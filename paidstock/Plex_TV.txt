@@ -1,0 +1,5 @@
+"miroracek:tv#1493774 | USERNAME = miroracek | Status = Active\u2705 | Plan = Lifetime Plex Pass | COUNTRY = United States \ud83c\uddfa\ud83c\uddf8",
+            "RTGALVANO:ionut258000258000 | USERNAME = rtgalvano | Status = Active\u2705 | Plan = Lifetime Plex Pass | COUNTRY = United States \ud83c\uddfa\ud83c\uddf8",
+            "xdblue@live.com:R2d2h2o!! | USERNAME = xdblue | Status = Active\u2705 | Plan = Lifetime Plex Pass | COUNTRY = Netherlands \ud83c\uddf3\ud83c\uddf1",
+            "j.fidds@outlook.com:Password2244? | USERNAME = GhostConn | Status = Active\u2705 | Plan = Lifetime Plex Pass | COUNTRY = United States",
+            "lumanyofelix1@gmail.com:d4phin3-ethan | USERNAME = papabearfelix1 | Status = Active\u2705 | Plan = Yearly Plex Pass | COUNTRY = United States \ud83c\uddfa\ud83c\uddf8"

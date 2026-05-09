@@ -1,0 +1,196 @@
+ "[balance: 0.19][currencies: USD]drolow4@hotmail.com:agasick4",
+            "[balance: 0.31][currencies: BRL]luishenrique.mariano@hotmail.com:Lavi1517.@",
+            "[balance: 5][currencies: BRL]andreitiburzio@hotmail.com:Ierdna6889",
+            "[balance: 4.07][currencies: SAR]ibra130775@hotmail.com:Aa130775@",
+            "[balance: 0.2][currencies: USD]militzagarcia19@hotmail.com:Ramos030846",
+            "[balance: 0.64][currencies: USD]gregwolbert@live.com:Gw687747!!",
+            "[balance: 0.89][currencies: USD]bigragu24@hotmail.com:Iamspartacus24",
+            "[balance: 20][currencies: MXN]chivista_11@hotmail.com:MEgamas1379",
+            "[balance: 0.5][currencies: USD]mrsmatthews7309@outlook.com:Kennedi08",
+            "[balance: 0.26][currencies: USD]looslems@live.com:Mahalo1023",
+            "[balance: 0.29][currencies: USD]obi.sultan@hotmail.com:Macbook1",
+            "[balance: 0.03][currencies: EUR]suesse_maus_stl@hotmail.de:stefanie11",
+            "[balance: 0.02][currencies: EUR]asturiano1985@hotmail.es:R.oviedo1234",
+            "[balance: 4.01][currencies: BRL]vitorsantos4432@hotmail.com:@DarkSouls4",
+            "[balance: 0.19][currencies: USD]kricket817@outlook.com:817Fwm817@",
+            "[balance: 0.27][currencies: JPY,USD]adamdelvalle@hotmail.com:Adamjr1023$$",
+            "[balance: 3.2][currencies: BRL]coldner@hotmail.com:Ccollier1995!",
+            "[balance: 0.19][currencies: USD]riasatmmobashar@hotmail.com:100Nawabs@",
+            "[balance: 0.3][currencies: USD]shauntimm@hotmail.com:Soccer123!",
+            "[balance: 0.13][currencies: USD,CAD]budaj_30@live.ca:Wethepeople88!",
+            "[balance: 0.11][currencies: EUR]num_code@hotmail.com:numcode2813",
+            "[balance: 0.01][currencies: BRL]k.pr.estes@hotmail.com:kprestes971302",
+            "[balance: 75][currencies: MXN]betojimrod@hotmail.com:Bonjovi0102",
+            "[balance: 0.53][currencies: USD]xiphi7@msn.com:Shuang928&",
+            "[balance: 0.15][currencies: EUR]eoin.konate@outlook.com:!Yyioy257",
+            "[balance: 0.91][currencies: EUR]djjonad@outlook.be:4684Haccourt",
+            "[balance: 0.4][currencies: BRL]lucasmelobarbosa79@outlook.com:robolutado12M@",
+            "[balance: 0.15][currencies: USD]kpcastillo21@outlook.com:Presley1042#",
+            "[balance: 0.76][currencies: GBP]bishbashboshbloke@hotmail.com:A125avogolf6969!!",
+            "[balance: 3][currencies: SAR]hemoplayz@hotmail.com:Ss400400",
+            "[balance: 0.3][currencies: GBP]joeriley1988@outlook.com:Supersaiyan3",
+            "[balance: 0.37][currencies: USD]fewo.k@hotmail.com:Lp6641105",
+            "[balance: 0.01][currencies: EUR]katan18@hotmail.de:Layla2021@",
+            "[balance: 0.05][currencies: EUR]jordan.hupin@hotmail.fr:Kenzoryan51100",
+            "[balance: 4.02][currencies: PLN]darek-_-lol@outlook.com:Maciek13012004",
+            "[balance: 0.01][currencies: USD]bshaley1957@hotmail.com:Grandma19571957$",
+            "[balance: 0.75][currencies: MXN]hi_pos@hotmail.com:PERSA194",
+            "[balance: 0.6][currencies: MXN]yessica_melina@hotmail.com:YESSIK850702",
+            "[balance: 2][currencies: EUR,BRL]elmo.chenyer@outlook.com:Specialmachine@1982",
+            "[balance: 1][currencies: USD]ralfsqaw@hotmail.com:Father1910$",
+            "[balance: 1.08][currencies: CAD]anthonyjr2009212@gmail.com:push2684!@",
+            "[balance: 4.21][currencies: BRL]rikelmeoliveira0123@gmail.com:72017314@",
+            "[balance: 10.01][currencies: ZAR]markmaythebest@gmail.com:flopa_777",
+            "[balance: 0.01][currencies: USD]sheryl671@hotmail.com:Pollyann56$$$",
+            "[balance: 374.00999999999993][currencies: SAR,CLP,GBP,USD]allan.vasquez3.0@outlook.com:Tobyted1988.",
+            "[balance: 1][currencies: BRL]noemiagracielle@hotmail.com:C8t5l3n3",
+            "[balance: 0.73][currencies: USD]tonyernestbooker@hotmail.co.uk:Belfry1995!",
+            "[balance: 0.64][currencies: USD]eddiemonster11@outlook.com:Maggies2001!",
+            "[balance: 0.01][currencies: GBP]deanbradley88@gmail.com:If320909***",
+            "[balance: 3.22][currencies: BRL]yurissilva04@hotmail.com:Silva2009@",
+            "[balance: 1.02][currencies: EUR]bobo0030@outlook.com:Iceman0015",
+            "[balance: 0.32][currencies: EUR]t.thomasdieter@outlook.de:Tom-Bali9004",
+            "[balance: 1][currencies: USD]endresnick@hotmail.com:Martycyo#1",
+            "[balance: 0.02][currencies: EUR]ilincic.zoran@live.at:zoran1970",
+            "[balance: 0.01][currencies: USD]sheldonlieberman@hotmail.com:Lily01132010$$",
+            "[balance: 0.01][currencies: USD]badlann1@outlook.com:t0mmyb0b@",
+            "[balance: 0.63][currencies: CAD]doc.proof@hotmail.com:Spiderman345",
+            "[balance: 0.02][currencies: EUR]asturiano1985@hotmail.es:R.oviedo1234",
+            "[balance: 0.64][currencies: USD]gregwolbert@live.com:Gw687747!!",
+            "[balance: 0.03][currencies: USD]semarahassan@hotmail.com:Soof1026$$$",
+            "[balance: 0.01][currencies: USD]endresnick@hotmail.com:Martycyo#1",
+            "[balance: 0.31][currencies: BRL]luishenrique.mariano@hotmail.com:Lavi1517.@",
+            "[balance: 0.32][currencies: EUR]t.thomasdieter@outlook.de:Tom-Bali9004",
+            "[balance: 0.01][currencies: USD]sheldonlieberman@hotmail.com:Lily01132010$$",
+            "[balance: 0.17][currencies: EUR]gabriele.podesta@outlook.it:Twister610@",
+            "[balance: 0.11][currencies: EUR]num_code@hotmail.com:numcode2813",
+            "[balance: 5][currencies: BRL]rrfiscal@hotmail.com:Cbr103540@",
+            "[balance: 0.22][currencies: EUR]abs1981@hotmail.de:filiz1981",
+            "[balance: 0.03][currencies: USD]verogorrinb@hotmail.com:Milagro1",
+            "[balance: 0.01][currencies: EUR]katan18@hotmail.de:Layla2021@",
+            "[balance: 1.41][currencies: BRL]weslley_boy1@hotmail.com:Weslley3600@",
+            "[balance: 0.2][currencies: USD]militzagarcia19@hotmail.com:Ramos030846",
+            "[balance: 0.05][currencies: USD,MXN]gcarloshdz1986@hotmail.com:Emanuel20122",
+            "[balance: 0.19][currencies: USD]drolow4@hotmail.com:agasick4",
+            "[balance: 3.2][currencies: BRL]coldner@hotmail.com:Ccollier1995!",
+            "[balance: 0.01][currencies: USD]dmortondfm2@hotmail.com:Lifeisgreat2@!",
+            "[balance: 0.49][currencies: USD]dom2003@live.com:Mound1408$!",
+            "[balance: 0.01][currencies: USD]tom173@msn.com:1Airborne",
+            "[balance: 0.03][currencies: USD]fitzmorrisjamie@outlook.com:@Splashtop9",
+            "[balance: 0.15][currencies: USD]kpcastillo21@outlook.com:Presley1042#",
+            "[balance: 0.49][currencies: USD]keairakhaukha@outlook.com:Huskers10!!",
+            "[balance: 0.15][currencies: EUR]eoin.konate@outlook.com:!Yyioy257",
+            "[balance: 0.3][currencies: GBP]joeriley1988@outlook.com:Supersaiyan3",
+            "[balance: 0.91][currencies: EUR]djjonad@outlook.be:4684Haccourt",
+            "[balance: 0.02][currencies: USD]wlcooper11@hotmail.com:Rookie10!",
+            "[balance: 0.01][currencies: USD,SAR]shrqaui@hotmail.com:Ahara556255",
+            "[balance: 4.01][currencies: BRL]vitorsantos4432@hotmail.com:@DarkSouls4",
+            "[balance: 60][currencies: MXN]chafer_ml@hotmail.com:imperiomaya5",
+            "[balance: 0.01][currencies: USD]ragetko2@outlook.com:Seraph13!",
+            "[balance: 16][currencies: MXN]sulema_tamez@hotmail.com:Mis4amores@@",
+            "[balance: 0.81][currencies: USD]jpace21694@outlook.com:A1014904",
+            "[balance: 0.19][currencies: USD]riasatmmobashar@hotmail.com:100Nawabs@",
+            "[balance: 0.01][currencies: USD]sheryl671@hotmail.com:Pollyann56$$$",
+            "[balance: 0.5][currencies: EUR]jacekkrupowicz@outlook.com:Korycin16140",
+            "[balance: 0.01][currencies: USD]busterb4345@hotmail.com:Igfcchsn62",
+            "[balance: 0.66][currencies: USD]tayloralford14@hotmail.com:Shibby69!!",
+            "[balance: 0.01][currencies: USD]damarclemons@outlook.com:kuromichan123",
+            "[balance: 0.05][currencies: EUR]florent94460@outlook.fr:Azerty971.",
+            "[balance: 0.07][currencies: USD]bpace75@live.com:Bp4200197601",
+            "[balance: 0.23][currencies: USD]omar50515@outlook.com:Omar5207#",
+            "[balance: 1.21][currencies: USD]armani8302@outlook.com:Spiderman2002!",
+            "[balance: 5][currencies: BRL]genilsonsilva81@hotmail.com:Ni552277@",
+            "[balance: 0.04][currencies: BRL]nathansoare@hotmail.com:haard6488",
+            "[balance: 0.04][currencies: USD]markquinn@hotmail.com:Tiger12*",
+            "[balance: 0.76][currencies: GBP]bishbashboshbloke@hotmail.com:A125avogolf6969!!",
+            "[balance: 21][currencies: TRY]fordandfait@hotmail.com:Fait11734.",
+            "[balance: 2][currencies: USD]lindemanlaw@msn.com:Booger69",
+            "[balance: 6][currencies: NOK]arlauvik@live.no:padding2n",
+            "[balance: 2.21][currencies: USD,BRL]soncarlos117115@outlook.com:Gokussj4@06",
+            "[balance: 0.78][currencies: GBP]billy.butterfield@live.co.uk:Westham6",
+            "[balance: 1183][currencies: COP]cellfernan05@gmail.com:cellfernan12012011"[balance: 4.85][currencies: BRL]simone.xaviercl@hotmail.com:Mt@170409
+[balance: 3.1][currencies: BRL,USD]pedroarth_@hotmail.com:18022007Pedro@
+[balance: 1.26][currencies: BRL]andersonluizpl@hotmail.com:Anderson@14041980
+[balance: 0.43][currencies: EUR]freanzis79@live.it:Zhanzhuang1979@
+[balance: 1][currencies: USD]sefagan@hotmail.com:knoX@0415
+[balance: 0.01][currencies: EUR]sofie1302@hotmail.be:Tayrontayko1302
+[balance: 7][currencies: MXN,USD]tetillobc@hotmail.com:Marioni123!
+[balance: 1.52][currencies: USD]americoantonio31@hotmail.com:solanlly321
+[balance: 1.6][currencies: AUD]fletcher.nixon@outlook.com:BellaMintie11
+[balance: 0.08][currencies: USD]doug_brett1970@hotmail.com:Kaytlynn1993!
+[balance: 25][currencies: USD]cdmwhm@outlook.com:WHM123whm
+[balance: 0.5][currencies: USD]pamndavematthai@hotmail.com:Livelaughlove97
+[balance: 0.67][currencies: EUR]dannyexpo@hotmail.com:Ferrari2003@
+[balance: 1.02][currencies: USD]maryjogeb@hotmail.com:Otis7151
+[balance: 29][currencies: BRL,EUR]r.s.mansur@hotmail.com:RoMan6451895
+[balance: 0.53][currencies: USD]chrisfetherman@hotmail.com:Yankees01!
+[balance: 0.02][currencies: USD]ship64@comcast.net:Clarksonjay!!1
+[balance: 0.07][currencies: USD,MXN]carmar_1154@hotmail.com:Fonseca1114
+[balance: 0.01][currencies: USD]dmortondfm2@hotmail.com:Lifeisgreat2@!
+[balance: 0.03][currencies: USD]verogorrinb@hotmail.com:Milagro1
+[balance: 0.85][currencies: EUR]steven.autem@outlook.fr:Jetaime.62
+[balance: 0.29][currencies: USD]davidmadeux1000@hotmail.com:Rocky1000!!!!!
+[balance: 0.01][currencies: USD]gennyseaburn@msn.com:Steeler13$
+[balance: 0.5][currencies: MXN]artureto275@outlook.com:Arturo275Chinos275$$$$$
+[balance: 0.19][currencies: USD]riasatmmobashar@hotmail.com:100Nawabs@
+[balance: 1.61][currencies: BRL]celsokbcao@outlook.com:Flamengo25
+[balance: 0.69][currencies: CAD]harjaap6@outlook.com:Harjaapluvs11
+[balance: 0.35][currencies: EUR]kevin.louy@hotmail.fr:Summers1992.
+[balance: 10.04][currencies: ZAR]gabrielsteyn2010@outlook.com:GabrielM1@@@
+[balance: 0.07][currencies: USD]andrei308@hotmail.com:Andrei1975
+[balance: 0.12][currencies: USD]beattydre42@outlook.com:Cournell42
+[balance: 1.11][currencies: USD]paws41807@hotmail.com:Peyton@07
+[balance: 4.5][currencies: BRL]pauloricardofranca2013@hotmail.com:Abc123paulinho
+[balance: 0.88][currencies: USD]karlsachsenheimer@outlook.com:Kss4606##@
+[balance: 1.08][currencies: USD]bporttownsend@msn.com:Freedom533!
+[balance: 0.24][currencies: USD]jecurwood@msn.com:Logan7590!
+[balance: 4.1][currencies: BRL]willian_skip@hotmail.com:#Cainasilva1206
+[balance: 0.04][currencies: BRL]nathansoare@hotmail.com:haard6488
+[balance: 0.05][currencies: USD,MXN]gcarloshdz1986@hotmail.com:Emanuel20122
+[balance: 1.96][currencies: BRL]anamaria1984s@hotmail.com:115161@am
+[balance: 0.11][currencies: USD,JPY,AUD]kaydenp66@outlook.com:Kaydenlmao12!!
+[balance: 0.53][currencies: USD]ngardiner@outlook.com:Lg478459!
+[balance: 1.08][currencies: USD]eyecaps@hotmail.com:Trocar8172
+[balance: 0.83][currencies: EUR]a_woudenberg@hotmail.com:Cornelien1@
+[balance: 0.63][currencies: CAD]doc.proof@hotmail.com:Spiderman345
+[balance: 0.01][currencies: USD]sheryl671@hotmail.com:Pollyann56$$$
+[balance: 0.03][currencies: USD]dmcgee77@hotmail.com:Maggie2059
+[balance: 0.05][currencies: CAD,USD,GBP]charlesandbas@hotmail.co.uk:Pinklady75!!
+[balance: 3.3][currencies: BRL]johnnwiller@hotmail.com:159159127Jw!
+[balance: 0.8][currencies: EUR]tasoeurdu92@hotmail.fr:Lol545454
+[balance: 25][currencies: TRY]wangshuoshuoabc@outlook.com:Wang1008@@@
+[balance: 0.16][currencies: USD]armani8302@outlook.com:Spiderman2002!
+[balance: 5][currencies: BRL]rrfiscal@hotmail.com:Cbr103540@
+[balance: 3.2][currencies: BRL]solania_bb@hotmail.com:@Solmaia2
+[balance: 5][currencies: BRL]gabisenac@hotmail.com:Abril1987
+[balance: 0.03][currencies: EUR]joepvdakker1234@hotmail.com:Moleneind25!
+[balance: 0.01][currencies: USD]busterb4345@hotmail.com:Igfcchsn62
+[balance: 6][currencies: NOK]arlauvik@live.no:padding2n
+[balance: 0.53][currencies: USD]xiphi7@msn.com:Shuang928&
+[balance: 0.08][currencies: EUR,CAD]houriasara@hotmail.com:Mju76yhn
+[balance: 0.02][currencies: CAD]dwolf1@hotmail.ca:D159753258456$
+[balance: 0.01][currencies: USD]endresnick@hotmail.com:Martycyo#1
+[balance: 1][currencies: USD]steve_weller@msn.com:Orioles1
+[balance: 2][currencies: BRL]eduardofelixx@outlook.com:Odraude360#
+[balance: 0.05][currencies: USD,MXN,EUR]lobo150@hotmail.com:Newuser09
+[balance: 0.26][currencies: GBP]danport1@hotmail.co.uk:DPphoto001!
+[balance: 0.5][currencies: EUR]christos.savvidis1@hotmail.com:Anastasia08@
+[balance: 0.02][currencies: EUR]asturiano1985@hotmail.es:R.oviedo1234
+[balance: 0.01][currencies: USD]badlann1@outlook.com:t0mmyb0b@
+[balance: 0.49][currencies: USD]keairakhaukha@outlook.com:Huskers10!!
+[balance: 0.5][currencies: USD]mrsmatthews7309@outlook.com:Kennedi08
+[balance: 0.03][currencies: EUR]suesse_maus_stl@hotmail.de:stefanie11
+[balance: 0.73][currencies: USD]tonyernestbooker@hotmail.co.uk:Belfry1995!
+[balance: 0.97][currencies: EUR]nico.1979@hotmail.de:Dicke123
+[balance: 0.02][currencies: BRL,GBP]vicki_zurek@hotmail.co.uk:Isaac2010
+[balance: 0.49][currencies: USD]cjrmurray2009@gmail.com:Clint2009!
+[balance: 0.01][currencies: EUR]alexandra.debesse@gmail.com:Nathan.2013
+[balance: 1.01][currencies: GBP]michalsvirbel@gmail.com:Jajomosko2980
+[balance: 16][currencies: MXN]aarongarciam2801@gmail.com:Ai280106
+[balance: 5][currencies: BRL]arthurmendes.rocha2016@gmail.com:arthurtutu04
+[balance: 0.15][currencies: USD]markus.noeske@yahoo.com:Kmm081095
+[balance: 2.55][currencies: BRL]thalesferfran@gmail.com:Gigante8486@
+[balance: 3.45][currencies: EUR]davidokeke987@gmail.com:Butzbach12!
+[balance: 7][currencies: SEK]musti.yonas@gmail.com:Sommar10
+[balance: 0.28][currencies: EUR]p.damij@gmail.com:Lennox212403
+[balance: 0.8][currencies: GBP]juliet.mccollum@hotmail.co.uk:Babymc2014
